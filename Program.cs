@@ -101,5 +101,6 @@ class Program
         {
             Console.WriteLine("Eşleşen kayıt bulunamadı.");
         }
+        Console.WriteLine($"\nToplam kayıt: {adet}");
     }
 }
